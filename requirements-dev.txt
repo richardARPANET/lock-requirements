@@ -1,5 +1,5 @@
 -r requirements.txt
-pytest==4.2.0
+pytest==9.0.3
 ipdb==0.11
 flake8==3.7.5
 pep8-naming==0.8.2
